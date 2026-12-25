@@ -6,5 +6,5 @@ metadata:
 data:
   APP_NAME: "TaskHub"
   APP_ENV: "lab"
-  APP_PORT: "8080"
+  APP_PORT: "80"
   LOG_LEVEL: "info"

@@ -15,8 +15,7 @@ spec:
             - -c
             - echo "TaskHub single execution completed"
   backoffLimit: 2
-
-
+---
 apiVersion: batch/v1
 kind: Job
 metadata:
@@ -24,7 +23,7 @@ metadata:
   namespace: taskhub
 spec:
   parallelism: 3
-  completions: 1
+  completions: 3
   template:
     spec:
       restartPolicy: Never
@@ -36,7 +35,7 @@ spec:
             - -c
             - echo "Parallel worker executed"
   backoffLimit: 2
-
+---
 apiVersion: batch/v1
 kind: Job
 metadata:
